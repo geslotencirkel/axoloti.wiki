@@ -1,2 +1,3 @@
 - table read object with string input instead of dropdown
+- string inlet object
 - table read, table size adjustment input values adjusted inside object instead of network of math objects (1-22)
