@@ -1,3 +1,3 @@
 - table read object with string input instead of dropdown
-- string inlet object
+- string inlet object (most likely needs patch.java adjustment in 'else if' section, if yes then outlet needs to be optimized there too)
 - table read, table size adjustment input values adjusted inside object instead of network of math objects (1-22)
